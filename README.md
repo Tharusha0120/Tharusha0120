@@ -1,119 +1,77 @@
-<!-- HEADER -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=800&height=80&lines=Hi%2C+I'm+Tharusha+Sehan;MSc+Photonics+Student+in+Germany;Sensors+%7C+Embedded+Systems+%7C+Photonics" alt="Hi, I'm Tharusha Sehan - MSc Photonics student in Germany" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0B1020,60:1E2A52,100:8A4B2A&text=Tharusha%20Sehan&fontColor=F8F4EC&fontSize=46&fontAlignY=42&desc=Sensors%20%7C%20Embedded%20Systems%20%7C%20Photonics&descSize=17&descAlignY=68" width="100%" alt="Tharusha Sehan - Sensors, Embedded Systems, Photonics" />
 
-<br/>
+<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tharusha-sehan)
-![Profile views](https://komarev.com/ghpvc/?username=Tharusha0120&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tharusha--sehan-F2B05E?style=flat-square&labelColor=0B1020)](https://www.linkedin.com/in/tharusha-sehan)
+![Location](https://img.shields.io/badge/Based_in-Steinfurt%2C_Germany-F2B05E?style=flat-square&labelColor=0B1020)
 
 </div>
 
----
+## From physical signal to useful data
 
-<!-- ABOUT -->
-## 👨‍💻 About Me
+I'm an electronics engineer studying for an MSc in Photonics at FH Münster. My work centres on **sensors**: building the hardware around them, getting clean data out of them, and making sense of the result.
 
-```yaml
-name: Tharusha Sehan
-role: MSc Photonics Student
-education:
-  - MSc Photonics, FH Münster, Germany (since 2026)
-  - BSc (Hons) Electronic & Telecommunication Engineering, KDU, Sri Lanka (2021-2025)
-experience: Intern, Final Testing of Inertial & Magnetic Sensors, Robert Bosch GmbH, Reutlingen (2025)
-location: Steinfurt, Germany
-languages: [English (C1), German (A2)]
-interests: [Integrated Photonics, MEMS Sensors, Embedded Systems, Image Processing]
+So far that has meant testing **MEMS inertial sensors** at Bosch, detecting elephants from **ground vibrations**, and working on **electric vehicle electronics**. I'm now moving into **integrated photonics**.
+
+**Currently working on**
+- Silicon microring biosensors: separating the binding signal from temperature drift
+- Image-based detection of surface defects on coated battery electrodes
+
+## Experience
+
+| | Role | Focus |
+| :--- | :--- | :--- |
+| **Robert Bosch GmbH**<br/>Reutlingen, Germany · 2025 | Electronic Engineer Intern, MEMS Inertial Sensors | Sensor characterization, PCB debugging, automated test prototypes in C/C++, data analysis in Python, SolidWorks fixtures, VNA measurements |
+| **University of Bremen**<br/>Bremen, Germany · 2024 | Research Associate | Vibration-based elephant detection, signal processing, machine learning on edge devices |
+| **Vega Innovations**<br/>Colombo, Sri Lanka · 2023–2024 | Electronic Engineering Intern | CAN communication, EV charging controller, RF testing, IoT key tag for electric motorcycles |
+
+## Selected projects
+
+### Elephant detection through ground vibration
+
+An underground sensor system that detects elephants from their footsteps, built to help reduce human-elephant conflict in remote areas. I led the final-year research team, working with the University of Bremen.
+
+```mermaid
+flowchart LR
+    A[Underground<br/>vibration sensors] --> B[Signal processing<br/>Fourier analysis]
+    B --> C[CNN and LSTM models<br/>TensorFlow Lite]
+    C --> D[LoRa<br/>wireless link]
 ```
 
-- 🔬 Exploring **silicon microring biosensors** and how to separate the binding signal from temperature drift
-- 🔋 Leading a 3-person project on **image-based defect detection** for coated battery electrodes
-- 🧪 Worked on sensor test setups and PCB debugging at **Bosch**
-- 💼 Open to **working student roles** in photonics, sensors and semiconductors
+`Portenta H7` `Raspberry Pi` `ESP32` `TensorFlow Lite` `LoRa` `DSP`
 
----
+### Gesture-controlled communication glove
 
-<!-- TECH STACK -->
-<div align="center">
+A wearable that turns hand gestures into voice commands, so a team can communicate without speaking. Flex sensors are read and processed on a microcontroller, then sent over Bluetooth.
 
-## 🛠️ Tech Stack
+`Arduino Nano` `Flex sensors` `HC-05 Bluetooth` `Signal processing`
 
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## Toolkit
 
-### Embedded & Hardware
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![I2C](https://img.shields.io/badge/I²C-6C63FF?style=for-the-badge)
-![SPI](https://img.shields.io/badge/SPI-6C63FF?style=for-the-badge)
-![PCB Debugging](https://img.shields.io/badge/PCB_Debugging-2E7D32?style=for-the-badge)
-![Sensor Testing](https://img.shields.io/badge/Sensor_Testing-2E7D32?style=for-the-badge)
+| Area | Tools and methods |
+| :--- | :--- |
+| **Programming** | C, C++, Python, MATLAB |
+| **Embedded** | STM32, ESP32, Arduino, Raspberry Pi, Portenta H7 |
+| **Communication** | I²C, SPI, CAN, LoRa, BLE, MQTT |
+| **Hardware** | PCB design and debugging, sensor calibration, VNA measurements, SolidWorks, 3D printing |
+| **Data** | Digital signal processing, Fourier and time-series analysis, CNN and LSTM models, TensorFlow Lite |
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![MS Project](https://img.shields.io/badge/MS_Project-31752F?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+## Research
 
-</div>
+- **Real-Time Wildlife Detection and Communication System Using Seismic Sensor Arrays**<br/>Co-author · IEEE · Germany India Conference on Innovation, Technology and Engineering, TU Berlin, 2026
+- **Wearable gesture-to-voice system for silent communication**<br/>Nominated for best research paper, Faculty of Engineering · KDU International Research Conference, 2023
 
----
+## Education
 
-<!-- STATS: cards are generated by .github/workflows/profile.yml -->
-<div align="center">
-
-## 📊 GitHub Stats
-
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="195" alt="GitHub stats" />
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="195" alt="Top languages by repository" />
+- **MSc Photonics**, FH Münster, Germany · since 2026
+- **BSc (Hons) Electronic and Telecommunication Engineering**, General Sir John Kotelawala Defence University, Sri Lanka · 2021–2025
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Tharusha0120&theme=tokyonight&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF&hide_border=true" height="195" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-<!-- SNAKE -->
 <div align="center">
 
-## 🐍 Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tharusha0120/Tharusha0120/main/assets/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tharusha0120/Tharusha0120/main/assets/snake.svg" />
-  <img src="https://raw.githubusercontent.com/Tharusha0120/Tharusha0120/main/assets/snake.svg" alt="Snake eating my contribution graph" />
-</picture>
+**Interested in sensors, embedded hardware or photonics?** [Connect with me on LinkedIn](https://www.linkedin.com/in/tharusha-sehan)
 
 </div>
-
----
-
-<!-- PUBLICATIONS -->
-<div align="center">
-
-## 📄 Publications
-
-| Paper | Venue | Year |
-| :---: | :---: | :---: |
-| Real-Time Wildlife Detection and Communication System Using Seismic Sensor Arrays (co-author) | Germany India Conference on Innovation, Technology and Engineering, TU Berlin (IEEE) | 2026 |
-
-</div>
-
----
-
-<!-- CONNECT -->
-<div align="center">
-
-## 🤝 Let's Connect
-
-Happy to talk about photonics, sensors, embedded systems or research.
-
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-6C63FF?style=for-the-badge)](https://www.linkedin.com/in/tharusha-sehan)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%" alt="" />
